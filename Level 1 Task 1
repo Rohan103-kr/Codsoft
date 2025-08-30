@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rohan | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header with name and tagline -->
+    <div class="header">
+        <h1>Rohan</h1>
+        <span>Frontend Dev & UI Learner</span>
+    </div>
+
+    <!-- About section with image and intro -->
+    <div class="about">
+        <img src="images/rohan.img.jpg" alt="Rohan's photo" class="profile-pic">
+        <div class="intro">
+            <h2>About Me</h2>
+            <p>
+                Hey! I’m Rohan — a frontend developer from India who enjoys turning ideas into websites.
+                I'm learning JavaScript and recently started playing with APIs and Git.
+            </p>
+        </div>
+    </div>
+
+    <!-- Skills -->
+    <div class="skills">
+        <h2>Skills</h2>
+        <p>These are the tools I’ve been using:</p>
+        <ul>
+            <li>HTML & CSS (obviously 😅)</li>
+            <li>JavaScript Basics</li>
+            <li>Git + GitHub</li>
+            <li>Basic React (learning phase)</li>
+        </ul>
+    </div>
+
+    <!-- Projects -->
+    <div class="projects">
+        <h2>Some Projects</h2>
+
+        <div class="project-card">
+            <h3>📱 Simple ToDo App</h3>
+            <p>Built with HTML, CSS, and a bit of JS. You can add and delete tasks (no database yet).</p>
+        </div>
+
+        <div class="project-card">
+            <h3>🌤️ Weather Fetcher</h3>
+            <p>Pulls real-time weather data using OpenWeather API. Works in most cities.</p>
+        </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact">
+        <h2>Get in Touch</h2>
+        <p>Email: rohankr.renu@gmail.com</p>
+        <p>Phone: +91 8188925616</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; 2025 Rohan</p>
+        <p>Made with 💻 + ☕</p>
+    </div>
+
+</body>
+</html>
+code for css
+
+
+/* No resets here, keeping it real and raw */
+
+body {
+    font-family: Georgia, serif;
+    background: #f8f4ec;
+    color: #333;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+/* Header Style */
+.header {
+    text-align: center;
+    background: #d9e4dd;
+    padding: 20px;
+    border-left: 6px solid #6c9a8b;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    margin-bottom: 5px;
+    font-size: 2.2em;
+}
+
+.header span {
+    font-style: italic;
+    color: #444;
+}
+
+/* About Section */
+.about {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.about img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 60px;
+    border: 3px solid #ccc;
+}
+
+.intro {
+    max-width: 600px;
+}
+
+/* Skills */
+.skills {
+    background: #fff;
+    padding: 15px;
+    border: 1px dashed #aaa;
+    margin-bottom: 30px;
+}
+
+.skills ul {
+    margin-top: 10px;
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+/* Projects */
+.projects {
+    background: #fefefe;
+    padding: 15px;
+    margin-bottom: 30px;
+}
+
+.project-card {
+    background: #f0f0f0;
+    padding: 10px;
+    margin: 10px 0;
+    border-left: 4px solid #5eaaa8;
+}
+
+/* Resume */
+.resume a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #21525f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.resume a:hover {
+    text-decoration: underline;
+}
+
+/* Contact */
+.contact {
+    background: #e0e0e0;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 40px;
+}
+
+
+
+
